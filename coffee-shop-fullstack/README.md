@@ -8,7 +8,6 @@ A small full-stack ordering and billing app:
 
 The app supports viewing coffee products, adding a product, creating an order, calculating 5% tax on the server, and viewing recent orders.
 
-
 ## 0. Prerequisites
 
 Install:

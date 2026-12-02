@@ -6,7 +6,7 @@ A small full-stack ordering and billing app:
 - MySQL 8 database
 - Docker, Docker Hub, Docker Compose and Kubernetes manifests
 
-The app supports viewing coffee products, adding a product, creating an order, calculating 5% tax on the server, and viewing recent orders.
+The app supports viewing coffee products, adding a product,creating an order, calculating 5% tax on the server, and viewing recent orders.
 
 ## 0. Prerequisites
 

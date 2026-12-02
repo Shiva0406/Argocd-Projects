@@ -201,7 +201,7 @@ Compose:
 docker compose down
 ```
 
-This keeps the named MySQL volume. To delete the database data too (destructive):
+This keeps the named MySQL volume.To delete the database data too (destructive):
 
 ```bash
 docker compose down -v

@@ -14,7 +14,7 @@ Install:
 - Docker Engine and Docker Compose plugin
 - Git (optional)
 - A Docker Hub account
-- A Kubernetes cluster for the final section (Kind, Minikube, kubeadm or a cloud cluster)
+- A Kubernetes cluster for the final section (Kind, Minikube, kubeadm or a cloud cluster) 
 
 The commands below assume Ubuntu/Linux and that Docker works for your user. On Windows, run the equivalent commands in WSL or PowerShell with path adjustments.  
 
